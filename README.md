@@ -28,5 +28,3 @@ Bu depo; CNC Shield v3 ve Arduino Uno tabanlı 4 eksenli SCARA robotun seri port
 3. `SCARA_Ac.bat` (veya `python scara_control_gui.py`) ile arayüzü açın, ilgili COM portunu seçip **Baglan** butonuna basın.
 4. Eksen hızlarını (`us`) kaydedip tek eksen (`S`) veya tüm eksenler (`T`) testlerini yapın.
 
-## Geliştirme Notları
-- Mekanik montaj, kayış/kasnak gerginliği, LM2596 5V kalibrasyonu ve servo entegrasyonu aşamalı commit'lerle bu depoya eklenecektir.
